@@ -8,10 +8,13 @@
 Применить различные методы машинного обучения для определения аутоантител, которые могут быть использованны в диагностике заболевания. Построить предсказывающую модель на их основе.
 
 Links
+
 1. Идея проекта основывается на статье :
 http://europepmc.org/articles/PMC3149629 
+
 2. Описание пакета PAA.
 http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4866526/
+
 3. Пример построения модели на основе Random Forest, используя пакет Caret.
 http://www.r-bloggers.com/predictive-modelling-fun-with-the-caret-package/ 
 
